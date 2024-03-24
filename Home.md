@@ -29,7 +29,7 @@ If you're reading this, it's because your device doesn't support 'curl', a binar
      ```
    
 6. **Choose the 'curl' binary.**
-   - This will open a menu. Enter option '6' and choose the 'curl' binary.
+   - This will open a menu. Enter option '6: Install binary' and choose the 'curl' binary.
 
 7. **Restart your device again.**
    - After selecting the 'curl' binary, restart your device again.
