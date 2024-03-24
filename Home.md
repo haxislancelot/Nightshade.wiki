@@ -1,5 +1,7 @@
 # Nightshade Wiki
 
+![Nightshade Logo](https://github.com/haxislancelot/Nightshade/raw/main/wiki.png)
+
 ## Introduction
 
 Nightshade is a simple application with some alternative modes that aim to improve the energy efficiency or performance of your device.
@@ -47,7 +49,9 @@ If you're reading this, it's because your device doesn't support 'curl', a binar
 
 ## Installation
 
-* Download [here](https://github.com/haxislancelot/Nightshade/releases).
+* **Download Nightshade:**
+  - Get the latest release from the official Nightshade repository.
+    [![Download Nightshade](https://img.shields.io/badge/Download-Nightshade-blue.svg)](https://github.com/haxislancelot/Nightshade/releases)
 - Before starting the app, grant superuser permission. If you're using Magisk, it will prompt for permission upon opening, just confirm.
 - The first time you launch the app, ensure you have internet access as scripts and configurations will be downloaded automatically. After this setup, internet access is not required for subsequent openings, but it will keep you updated if available.
 - Every time your device restarts, open the app to activate your preferred mode. It always remembers the last mode used and applies it upon opening. This process typically takes three to seven seconds.
