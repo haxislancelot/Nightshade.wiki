@@ -36,3 +36,15 @@ If you're reading this, it's because your device doesn't support 'curl', a binar
 
 8. **Ready to use Nightshade.**
    - Now you can use Nightshade smoothly.
+
+## Main script doesn't execute
+
+If Nightshade opens but doesn't run any modes, we may have several possible scenarios.
+
+1. **Your device doesn't support 'curl', so you'll need to [download it](https://github.com/haxislancelot/Nightshade/wiki#problem-with-curl) manually.**
+
+2. **You've downloaded the app, but not the main script.**
+   - Fixing this is relatively easy, just connect to the internet and open the app.
+
+3. **Main script is broken.**
+   - In this case you should report this to me in [my support group](https://t.me/nihilprojects), and then wait for me to fix it.
