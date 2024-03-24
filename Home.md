@@ -27,7 +27,6 @@ If you're reading this, it's because your device doesn't support 'curl', a binar
      ```
      su -c ccbins
      ```
-   
 6. **Choose the 'curl' binary.**
    - This will open a menu. Enter option '6: Install binary' and choose the 'curl' binary.
 
