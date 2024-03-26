@@ -6,12 +6,22 @@
 
 Nightshade is a simple application with some alternative modes that aim to improve the energy efficiency or performance of your device.
 
+## Installation 
+To correctly install Nightshade, you must download it through this [**link**](https://github.com/haxislancelot/Nightshade/releases), otherwise be as suspicious as possible.
+
+1. Before launching the application, **allow it root access** if you are using KSU or another alternative method. If you are using Magisk, open the application and the application will ask for root, just click.
+   - Before starting the application, **make sure you are connected to the internet** for correct installation, otherwise Nightshade will not be able to download and update the main script, along with other features.
+
+2. **A toast message should appear** notifying you that the application responsible for toast messages has been successfully downloaded. This will only appear the first time you open the app.
+
+3. The main script is **updated every time you open the internet-connected application**, but you are still responsible for updating the application. Check the support group for updates.
+
 ## Problem with 'curl'
 
 If you're reading this, it's because your device doesn't support 'curl', a binary used in my application, and without it, the app won't function properly. To work around this issue, follow these steps:
 
 1. **Download Cross Compiled Binaries.**
-   - You can download Ccbins from the link [here](https://zackptg5.com/downloads/ccbins_v11.zip).
+   - You can download Ccbins from the link [**here**](https://zackptg5.com/downloads/ccbins_v11.zip).
 
 2. **Install as module in your Magisk or KSU.**
    - After downloading the ZIP file, install it as a module in your Magisk or KSU.
@@ -40,14 +50,14 @@ If you're reading this, it's because your device doesn't support 'curl', a binar
 
 If Nightshade opens but doesn't run any modes, we may have several possible scenarios.
 
-1. **Your device doesn't support 'curl', so you'll need to [download it](https://github.com/haxislancelot/Nightshade/wiki#problem-with-curl) manually.**
+1. **Your device doesn't support 'curl', so you'll need to [**download it**](https://github.com/haxislancelot/Nightshade/wiki#problem-with-curl) manually.**
    - Follow all the steps and you'll be able to fix it.
 
 2. **You've downloaded the app, but not the main script.**
    - Fixing this is relatively easy, just connect to the internet and open the app.
 
 3. **Main script is broken.**
-   - In this case you should report this to me in my [support group](https://t.me/nihilprojects), and then wait for me to fix it.
+   - In this case you should report this to me in my [**support group**](https://t.me/nihilprojects), and then wait for me to fix it.
 
 ## Notification: "[ERROR] Your device does not support this mode"
 
