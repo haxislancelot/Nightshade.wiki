@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Nightshade is a simple application with some alternative modes that aim to improve the energy efficiency or performance of your device.
+"Nightshade is a project created by an enthusiast who dedicates his free time to a strangely strange hobby - building things, creating and imagining ideas. This enthusiast doesn't know how to explain why he does this, much less how he manages to do such complex and grandiose things alone, but he imagines, dreams and makes these things come true, using. Blessed by his Brazilian way of performing the infamous tricks, he dreams of one day being able to help people who don't have such powerful machines, improving their experience as much as possible."
 
 ## Installation 
 To correctly install Nightshade, you must download it through this [**link**](https://github.com/haxislancelot/Nightshade/releases), otherwise be as suspicious as possible.
