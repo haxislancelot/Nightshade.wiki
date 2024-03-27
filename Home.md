@@ -21,7 +21,7 @@ To correctly install Nightshade, you must download it through this [**link**](ht
 If you're reading this, it's because **your device doesn't support** `curl`, a binary used in my application, and without it, the app won't function properly. To work around this issue, follow these steps:
 
 1. **Download Cross Compiled Binaries.**
-   - You can download Ccbins from the link [**here**](https://zackptg5.com/downloads/ccbins_v11.zip).
+   - First of all you must install **Cross Compiled Binaries**, responsible for installing several useful binaries that should be in all roms, but unfortunately many do not have them. You can download Ccbins from the link [**here**](https://zackptg5.com/downloads/ccbins_v11.zip).
 
 2. **Install as module in your Magisk or KSU.**
    - After downloading the ZIP file, install it as a module in your Magisk or KSU.
@@ -42,7 +42,7 @@ If you follow all the steps above, you will be ready to use Nightshade, open the
 If Nightshade opens but doesn't run any modes, we may have several possible scenarios.
 
 1. **Your device doesn't support 'curl', so you'll need to [**download it**](https://github.com/haxislancelot/Nightshade/wiki#problem-with-curl) manually.**
-   - Follow all the steps and you'll be able to fix it.
+   - To ensure that your device does not support `curl`, go into your terminal and type `su -c curl`.
 
 2. **You've downloaded the app, but not the main script.**
    - Fixing this is relatively easy, just connect to the internet and open the app.
