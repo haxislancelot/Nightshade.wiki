@@ -52,4 +52,4 @@ If Nightshade opens but doesn't run any modes, we may have several possible scen
 
 ## Notification: "[ERROR] Your device does not support this mode"
 
-If you get separated with this message, there is nothing you can do for now as these modes do not exist for Mediatek devices.
+If you get this message, there is nothing you can do for now as these modes do not exist for Mediatek devices.
