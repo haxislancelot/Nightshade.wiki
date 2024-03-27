@@ -1,3 +1,7 @@
+## What devices support Nightshade?
+
+Well, Nightshade has official support for devices with the Snapdragon and Mediatek chipset. The other processors may not work correctly and may present bugs, with many parameters not being applied, making the application inefficient.
+
 ## How to get the logs?
 
 It's very simple, you just need a file manager. 
@@ -13,7 +17,3 @@ Well, I still don't know the exact reason for this, but we can deduce that the h
 ## Why do my apps always close when applying gaming mode?
 
 This is a gaming mode feature. When applying gaming mode, the script makes a series of settings in the kernel parameters, and one of them ends up clearing the RAM, leaving it free for other purposes (in this case games).
-
-## Quais dispositivos suportam Nightshade?
-
-Well, Nightshade has official support for devices with the Snapdragon and Mediatek chipset. The other processors may not work correctly and may present bugs, with many parameters not being applied, making the application inefficient.
