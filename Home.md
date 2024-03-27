@@ -16,9 +16,9 @@ To correctly install Nightshade, you must download it through this [**link**](ht
 
 3. The main script is **updated every time you open the internet-connected application**, but you are still responsible for updating the application. Check the support group for updates.
 
-## Problem with 'curl'
+## Problem with curl
 
-If you're reading this, it's because your device doesn't support 'curl', a binary used in my application, and without it, the app won't function properly. To work around this issue, follow these steps:
+If you're reading this, it's because your device doesn't support `curl`, a binary used in my application, and without it, the app won't function properly. To work around this issue, follow these steps:
 
 1. **Download Cross Compiled Binaries.**
    - You can download Ccbins from the link [**here**](https://zackptg5.com/downloads/ccbins_v11.zip).
@@ -27,24 +27,15 @@ If you're reading this, it's because your device doesn't support 'curl', a binar
    - After downloading the ZIP file, install it as a module in your Magisk or KSU.
 
 3. **Restart your device.**
-   - After installing the module, restart your device.
+   - After the module is installed successfully, you must restart your device.
 
-4. **Open Termux.**
-   - After restarting your device, open Termux.
+4. **Open Termux and execute ccbins.**
+   - Open Termux and grant super user permissions, do this by typing `su` in the terminal. After that type `ccbins` and the menu should appear.
 
-5. **Enter the following commands.**
-   - Execute the following commands in Termux:
-     ```
-     su -c ccbins
-     ```
-6. **Choose the 'curl' binary.**
-   - This will open a menu. Enter option '6: Install binary' and choose the 'curl' binary.
+5. **Choose the `curl` binary.**
+   - Enter option `6: Install binary` and choose the `curl` binary. After that **restart** your device.
 
-7. **Restart your device again.**
-   - After selecting the 'curl' binary, restart your device again.
-
-8. **Ready to use Nightshade.**
-   - Now you can use Nightshade smoothly.
+If you follow all the steps above, you will be ready to use Nightshade, open the app and enjoy!
 
 ## Main script doesn't execute
 
