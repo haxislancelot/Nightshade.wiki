@@ -18,7 +18,7 @@ To correctly install Nightshade, you must download it through this [**link**](ht
 
 ## Problem with curl
 
-If you're reading this, it's because your device doesn't support `curl`, a binary used in my application, and without it, the app won't function properly. To work around this issue, follow these steps:
+If you're reading this, it's because **your device doesn't support** `curl`, a binary used in my application, and without it, the app won't function properly. To work around this issue, follow these steps:
 
 1. **Download Cross Compiled Binaries.**
    - You can download Ccbins from the link [**here**](https://zackptg5.com/downloads/ccbins_v11.zip).
